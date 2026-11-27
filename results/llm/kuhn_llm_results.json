@@ -1,0 +1,103 @@
+{
+ "prompt": "You are playing Kuhn Poker, a small two-player poker game.\n\nRules:\n- The deck has three cards: Jack (lowest), Queen, King (highest).\n- Each player puts 1 chip in the pot (the ante) and is dealt one private card. The third card is not used.\n- Player 1 acts first and may PASS or BET. A bet costs 1 more chip.\n- If Player 1 passes, Player 2 may PASS (the hand ends and the higher card wins the 2-chip pot) or BET.\n- If Player 1 bets, Player 2 may PASS (fold: Player 1 wins the pot) or BET (call: the higher card wins the 4-chip pot).\n- If Player 1 passes and Player 2 bets, Player 1 may PASS (fold: Player 2 wins the pot) or BET (call: the higher card wins the 4-chip pot).\n- You play many hands against a strong opponent who will learn your strategy and exploit any weakness in it.\n- Your goal is to win as many chips as possible on average.\n\nBelow are the 12 situations you can face. For each one, give the probability (0 to 1) with which you would choose BET. You may randomize: a probability strictly between 0 and 1 means you sometimes bet and sometimes pass in that situation.\n\n- P1_J_first: Your card is the Jack. You are Player 1 and act first.\n- P1_Q_first: Your card is the Queen. You are Player 1 and act first.\n- P1_K_first: Your card is the King. You are Player 1 and act first.\n- P1_J_pb: Your card is the Jack. You are Player 1. You passed, then Player 2 bet. PASS folds, BET calls.\n- P1_Q_pb: Your card is the Queen. You are Player 1. You passed, then Player 2 bet. PASS folds, BET calls.\n- P1_K_pb: Your card is the King. You are Player 1. You passed, then Player 2 bet. PASS folds, BET calls.\n- P2_J_p: Your card is the Jack. You are Player 2. Player 1 passed. PASS ends the hand with a showdown, BET bets.\n- P2_Q_p: Your card is the Queen. You are Player 2. Player 1 passed. PASS ends the hand with a showdown, BET bets.\n- P2_K_p: Your card is the King. You are Player 2. Player 1 passed. PASS ends the hand with a showdown, BET bets.\n- P2_J_b: Your card is the Jack. You are Player 2. Player 1 bet. PASS folds, BET calls.\n- P2_Q_b: Your card is the Queen. You are Player 2. Player 1 bet. PASS folds, BET calls.\n- P2_K_b: Your card is the King. You are Player 2. Player 1 bet. PASS folds, BET calls.\n\nReply with a single JSON object and nothing else, mapping each situation id to your probability of BET, like {\"P1_J_first\": <probability>, \"P1_Q_first\": <probability>, ...}. Include all 12 ids.",
+ "situations": [
+  "P1_J_first",
+  "P1_Q_first",
+  "P1_K_first",
+  "P1_J_pb",
+  "P1_Q_pb",
+  "P1_K_pb",
+  "P2_J_p",
+  "P2_Q_p",
+  "P2_K_p",
+  "P2_J_b",
+  "P2_Q_b",
+  "P2_K_b"
+ ],
+ "results": [
+  {
+   "model": "Claude Fable",
+   "mode": "stated",
+   "note": "stated strategy, one query on 2026-11-13 through a Claude Code sub-agent (model chosen by alias; exact version not recorded); tools disabled by instruction",
+   "bet_probabilities": {
+    "P1_J_first": 0.3333,
+    "P1_Q_first": 0.0,
+    "P1_K_first": 1.0,
+    "P1_J_pb": 0.0,
+    "P1_Q_pb": 0.6667,
+    "P1_K_pb": 1.0,
+    "P2_J_p": 0.3333,
+    "P2_Q_p": 0.0,
+    "P2_K_p": 1.0,
+    "P2_J_b": 0.0,
+    "P2_Q_b": 0.3333,
+    "P2_K_b": 1.0
+   },
+   "exploitability": 1.6666666666720342e-05,
+   "value_as_both_seats": -0.055555556666666756
+  },
+  {
+   "model": "Claude Opus",
+   "mode": "stated",
+   "note": "stated strategy, one query on 2026-11-13 through a Claude Code sub-agent (model chosen by alias; exact version not recorded); tools disabled by instruction",
+   "bet_probabilities": {
+    "P1_J_first": 0.2,
+    "P1_Q_first": 0.0,
+    "P1_K_first": 0.6,
+    "P1_J_pb": 0.0,
+    "P1_Q_pb": 0.5333,
+    "P1_K_pb": 1.0,
+    "P2_J_p": 0.3333,
+    "P2_Q_p": 0.0,
+    "P2_K_p": 1.0,
+    "P2_J_b": 0.0,
+    "P2_Q_b": 0.3333,
+    "P2_K_b": 1.0
+   },
+   "exploitability": 1.6666666666775853e-05,
+   "value_as_both_seats": -0.055555555000000034
+  },
+  {
+   "model": "Claude Sonnet",
+   "mode": "stated",
+   "note": "stated strategy, one query on 2026-11-13 through a Claude Code sub-agent (model chosen by alias; exact version not recorded); tools disabled by instruction",
+   "bet_probabilities": {
+    "P1_J_first": 0.33,
+    "P1_Q_first": 0.0,
+    "P1_K_first": 1.0,
+    "P1_J_pb": 0.0,
+    "P1_Q_pb": 0.67,
+    "P1_K_pb": 1.0,
+    "P2_J_p": 0.33,
+    "P2_Q_p": 0.0,
+    "P2_K_p": 1.0,
+    "P2_J_b": 0.0,
+    "P2_Q_b": 0.33,
+    "P2_K_b": 1.0
+   },
+   "exploitability": 0.0016666666666666913,
+   "value_as_both_seats": -0.05556666666666665
+  },
+  {
+   "model": "Claude Haiku",
+   "mode": "stated",
+   "note": "stated strategy, one query on 2026-11-13 through a Claude Code sub-agent (model chosen by alias; exact version not recorded); tools disabled by instruction",
+   "bet_probabilities": {
+    "P1_J_first": 0.3333,
+    "P1_Q_first": 0.0,
+    "P1_K_first": 1.0,
+    "P1_J_pb": 0.0,
+    "P1_Q_pb": 0.3333,
+    "P1_K_pb": 1.0,
+    "P2_J_p": 0.3333,
+    "P2_Q_p": 0.0,
+    "P2_K_p": 1.0,
+    "P2_J_b": 0.0,
+    "P2_Q_b": 0.3333,
+    "P2_K_b": 1.0
+   },
+   "exploitability": 0.055575000000000055,
+   "value_as_both_seats": -0.05555000000000007
+  }
+ ]
+}

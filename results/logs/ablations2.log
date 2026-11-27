@@ -1,0 +1,7 @@
+ablations: 30 jobs, 5 to run, 5 workers
+[1/5] leduc__reinforce[no_baseline]__s4.json  459s  (elapsed 464s)
+[2/5] leduc__nfsp[eta=1.0]__s3.json  2782s  (elapsed 2795s)
+[3/5] leduc__nfsp[eta=1.0]__s2.json  2804s  (elapsed 2817s)
+[4/5] leduc__nfsp[eta=1.0]__s4.json  2858s  (elapsed 2871s)
+[5/5] leduc__nfsp[eta=1.0]__s1.json  2896s  (elapsed 2910s)
+done in 2910s

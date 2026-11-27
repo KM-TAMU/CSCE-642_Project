@@ -1,0 +1,4 @@
+kuhn cfr: exploitability 4.31e-03 after 10000 iterations, value -0.05552, 1s
+kuhn cfr_plus: exploitability 9.63e-06 after 10000 iterations, value -0.05556, 1s
+leduc cfr: exploitability 2.51e-01 after 2000 iterations, value -0.09043, 12s
+leduc cfr_plus: exploitability 1.71e-04 after 2000 iterations, value -0.08560, 22s

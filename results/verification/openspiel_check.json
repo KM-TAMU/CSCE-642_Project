@@ -1,0 +1,230 @@
+{
+ "kuhn": {
+  "num_infosets": 12,
+  "rows": [
+   {
+    "policy": "uniform random",
+    "ours": 0.45833333333333326,
+    "openspiel": 0.45833333333333326,
+    "openspiel_nash_conv": 0.9166666666666666,
+    "our_value": 0.12500000000000006,
+    "openspiel_value": 0.12500000000000003,
+    "max_abs_diff": 2.7755575615628914e-17
+   },
+   {
+    "policy": "always bet",
+    "ours": 0.3333333333333333,
+    "openspiel": 0.33333333333333326,
+    "openspiel_nash_conv": 0.6666666666666665,
+    "our_value": 0.0,
+    "openspiel_value": 0.0,
+    "max_abs_diff": 5.551115123125783e-17
+   },
+   {
+    "policy": "random stochastic",
+    "ours": 0.6664741076449014,
+    "openspiel": 0.6664741076449014,
+    "openspiel_nash_conv": 1.332948215289803,
+    "our_value": 0.15620661099638813,
+    "openspiel_value": 0.15620661099638816,
+    "max_abs_diff": 2.7755575615628914e-17
+   },
+   {
+    "policy": "CFR+ average",
+    "ours": 9.6327569815563e-06,
+    "openspiel": 9.632756981570179e-06,
+    "openspiel_nash_conv": 1.9265513963140357e-05,
+    "our_value": -0.05555555911116994,
+    "openspiel_value": -0.05555555911116988,
+    "max_abs_diff": 5.551115123125783e-17
+   },
+   {
+    "policy": "q_learning greedy (seed 0)",
+    "ours": 0.16666666666666666,
+    "openspiel": 0.16666666666666663,
+    "openspiel_nash_conv": 0.33333333333333326,
+    "our_value": 0.0,
+    "openspiel_value": 0.0,
+    "max_abs_diff": 2.7755575615628914e-17
+   },
+   {
+    "policy": "q_learning time_average (seed 0)",
+    "ours": 0.15875466666666674,
+    "openspiel": 0.15875466666666668,
+    "openspiel_nash_conv": 0.31750933333333337,
+    "our_value": -0.0003363120998332858,
+    "openspiel_value": -0.00033631209983331356,
+    "max_abs_diff": 5.551115123125783e-17
+   },
+   {
+    "policy": "reinforce current (seed 0)",
+    "ours": 0.15702761224959394,
+    "openspiel": 0.1570276122495939,
+    "openspiel_nash_conv": 0.3140552244991878,
+    "our_value": 0.007995397641630486,
+    "openspiel_value": 0.00799539764163043,
+    "max_abs_diff": 5.551115123125783e-17
+   },
+   {
+    "policy": "reinforce time_average (seed 0)",
+    "ours": 0.005603597035358399,
+    "openspiel": 0.005603597035358315,
+    "openspiel_nash_conv": 0.01120719407071663,
+    "our_value": -0.055621081199831945,
+    "openspiel_value": -0.055621081199831945,
+    "max_abs_diff": 8.326672684688674e-17
+   },
+   {
+    "policy": "dqn greedy (seed 0)",
+    "ours": 0.25,
+    "openspiel": 0.25,
+    "openspiel_nash_conv": 0.5,
+    "our_value": 0.16666666666666666,
+    "openspiel_value": 0.16666666666666669,
+    "max_abs_diff": 2.7755575615628914e-17
+   },
+   {
+    "policy": "dqn time_average (seed 0)",
+    "ours": 0.10689016666666665,
+    "openspiel": 0.10689016666666662,
+    "openspiel_nash_conv": 0.21378033333333324,
+    "our_value": -0.04287067232766664,
+    "openspiel_value": -0.04287067232766667,
+    "max_abs_diff": 2.7755575615628914e-17
+   },
+   {
+    "policy": "nfsp average_network (seed 0)",
+    "ours": 0.005527739328583928,
+    "openspiel": 0.005527739328583914,
+    "openspiel_nash_conv": 0.011055478657167828,
+    "our_value": -0.05566667632626976,
+    "openspiel_value": -0.05566667632626976,
+    "max_abs_diff": 1.3877787807814457e-17
+   },
+   {
+    "policy": "nfsp greedy_best_response (seed 0)",
+    "ours": 0.16666666666666666,
+    "openspiel": 0.16666666666666666,
+    "openspiel_nash_conv": 0.3333333333333333,
+    "our_value": 0.0,
+    "openspiel_value": 0.0,
+    "max_abs_diff": 0.0
+   }
+  ]
+ },
+ "leduc": {
+  "num_infosets": 936,
+  "rows": [
+   {
+    "policy": "uniform random",
+    "ours": 2.373611111111112,
+    "openspiel": 2.373611111111111,
+    "openspiel_nash_conv": 4.747222222222222,
+    "our_value": -0.07812499999999985,
+    "openspiel_value": -0.078125,
+    "max_abs_diff": 8.881784197001252e-16
+   },
+   {
+    "policy": "always bet",
+    "ours": 2.366666666666667,
+    "openspiel": 2.3666666666666663,
+    "openspiel_nash_conv": 4.7333333333333325,
+    "our_value": -1.1102230246251565e-16,
+    "openspiel_value": 0.0,
+    "max_abs_diff": 8.881784197001252e-16
+   },
+   {
+    "policy": "random stochastic",
+    "ours": 2.608562057876354,
+    "openspiel": 2.608562057876354,
+    "openspiel_nash_conv": 5.217124115752708,
+    "our_value": -0.022269908501148725,
+    "openspiel_value": -0.022269908501148777,
+    "max_abs_diff": 5.204170427930421e-17
+   },
+   {
+    "policy": "CFR+ average",
+    "ours": 7.886047586413286e-05,
+    "openspiel": 7.886047586425082e-05,
+    "openspiel_nash_conv": 0.00015772095172850165,
+    "our_value": -0.08560276720767447,
+    "openspiel_value": -0.08560276720767446,
+    "max_abs_diff": 1.1796119636642288e-16
+   },
+   {
+    "policy": "q_learning greedy (seed 0)",
+    "ours": 1.8375000000000004,
+    "openspiel": 1.8375,
+    "openspiel_nash_conv": 3.675,
+    "our_value": -0.008333333333333338,
+    "openspiel_value": -0.008333333333333318,
+    "max_abs_diff": 4.440892098500626e-16
+   },
+   {
+    "policy": "q_learning time_average (seed 0)",
+    "ours": 0.9164851666666665,
+    "openspiel": 0.9164851666666667,
+    "openspiel_nash_conv": 1.8329703333333334,
+    "our_value": 0.01921059145833337,
+    "openspiel_value": 0.019210591458333343,
+    "max_abs_diff": 2.220446049250313e-16
+   },
+   {
+    "policy": "reinforce current (seed 0)",
+    "ours": 1.0610510031284985,
+    "openspiel": 1.0610510031284985,
+    "openspiel_nash_conv": 2.122102006256997,
+    "our_value": -0.12482021233501117,
+    "openspiel_value": -0.12482021233501109,
+    "max_abs_diff": 8.326672684688674e-17
+   },
+   {
+    "policy": "reinforce time_average (seed 0)",
+    "ours": 0.6599284565409942,
+    "openspiel": 0.659928456540994,
+    "openspiel_nash_conv": 1.319856913081988,
+    "our_value": -0.08319254782903361,
+    "openspiel_value": -0.0831925478290336,
+    "max_abs_diff": 2.220446049250313e-16
+   },
+   {
+    "policy": "dqn greedy (seed 0)",
+    "ours": 3.0624999999999996,
+    "openspiel": 3.0625,
+    "openspiel_nash_conv": 6.124999999999999,
+    "our_value": -0.7583333333333333,
+    "openspiel_value": -0.7583333333333333,
+    "max_abs_diff": 4.440892098500626e-16
+   },
+   {
+    "policy": "dqn time_average (seed 0)",
+    "ours": 0.8820945,
+    "openspiel": 0.8820945,
+    "openspiel_nash_conv": 1.764189,
+    "our_value": -0.1606025705883333,
+    "openspiel_value": -0.16060257058833333,
+    "max_abs_diff": 2.7755575615628914e-17
+   },
+   {
+    "policy": "nfsp average_network (seed 0)",
+    "ours": 0.3622990724578735,
+    "openspiel": 0.3622990724578735,
+    "openspiel_nash_conv": 0.724598144915747,
+    "our_value": -0.12332894087243441,
+    "openspiel_value": -0.12332894087243434,
+    "max_abs_diff": 6.938893903907228e-17
+   },
+   {
+    "policy": "nfsp greedy_best_response (seed 0)",
+    "ours": 1.291666666666667,
+    "openspiel": 1.2916666666666665,
+    "openspiel_nash_conv": 2.583333333333333,
+    "our_value": -0.35833333333333334,
+    "openspiel_value": -0.3583333333333334,
+    "max_abs_diff": 4.440892098500626e-16
+   }
+  ]
+ },
+ "worst_abs_diff": 8.881784197001252e-16,
+ "openspiel_version": "1.6.11"
+}

@@ -1,0 +1,18 @@
+{
+ "model": "Claude Sonnet",
+ "note": "stated strategy, one query on 2026-11-13 through a Claude Code sub-agent (model chosen by alias; exact version not recorded); tools disabled by instruction",
+ "reply": {
+  "P1_J_first": 0.33,
+  "P1_Q_first": 0.0,
+  "P1_K_first": 1.0,
+  "P1_J_pb": 0.0,
+  "P1_Q_pb": 0.67,
+  "P1_K_pb": 1.0,
+  "P2_J_p": 0.33,
+  "P2_Q_p": 0.0,
+  "P2_K_p": 1.0,
+  "P2_J_b": 0.0,
+  "P2_Q_b": 0.33,
+  "P2_K_b": 1.0
+ }
+}

@@ -1,0 +1,11 @@
+# Python 3.11. Everything runs on a CPU.
+# PyTorch CPU build: pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+numpy==2.4.6
+scipy==1.17.1
+matplotlib==3.11.2
+pytest==9.2.0
+
+# Optional:
+#   open_spiel   - only for experiments/openspiel_check.py (verification; Linux/macOS/WSL, no Windows wheel)
+#   anthropic    - only for `python -m experiments.run_llm sample` (LLM stretch goal through the API)
